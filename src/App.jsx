@@ -1,7 +1,7 @@
 import { v4 as uuidv4 } from "uuid";
-import HeroComponent from "./HeroComponent";
-import FooterComponent from "./FooterComponent";
-import { MainComponent } from "./MainComponent";
+import HeroComponent from "./components/HeroComponent/HeroComponent";
+import FooterComponent from "./components/FooterComponent/FooterComponent";
+import { MainComponent } from "./components/MainComponent/MainComponent";
 export default function App() {
   const uniqueId = uuidv4();
   return (
